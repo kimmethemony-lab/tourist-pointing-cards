@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" rx="14" fill="#0f172a"/>
+  <rect x="8" y="10" width="48" height="34" rx="9" fill="#ffffff"/>
+  <path d="M20 41 L20 54 L33 41 Z" fill="#ffffff"/>
+  <text x="32" y="35" text-anchor="middle" font-size="24" font-weight="800" fill="#0f172a" font-family="-apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">가</text>
+  <circle cx="52" cy="12" r="7" fill="#f59e0b"/>
+  <circle cx="52" cy="12" r="2.6" fill="#0f172a"/>
+</svg>
